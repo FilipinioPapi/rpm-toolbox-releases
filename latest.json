@@ -1,7 +1,7 @@
 {
-  "version": "3.0.34",
-  "notes": "- \"Kept for good\" is now \"Personal box\"; personal boxes are listed under With a person, tagged.",
-  "exe": "3.0.34/RPM-Toolbox.exe",
-  "sha256": "3440b1f7a33bdc52dd73ef1a22b238189723f073b2e767973eb7bf5a84dda84e",
-  "size": 25527296
+  "version": "3.0.35",
+  "notes": "- Boxes that weren't hung stay with the person, marked To return, until someone taps Returned.",
+  "exe": "3.0.35/RPM-Toolbox.exe",
+  "sha256": "5ce49da8e0d17c47c554871fd6662d2f16e0bf8740d2a2b2ec365bdab7ac5ea0",
+  "size": 25532928
 }
