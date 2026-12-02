@@ -1,7 +1,7 @@
 {
-  "version": "3.0.36",
-  "notes": "- Boxes on the way to a property show at that property everywhere (Properties, property and unit pages, Pull a Box, search).",
-  "exe": "3.0.36/RPM-Toolbox.exe",
-  "sha256": "e17f2eaf105296511598ff12a0eea2fe9c3761d837f171c288f6e45581a5475d",
-  "size": 25536512
+  "version": "3.0.37",
+  "notes": "- Picked Up: pick the property, tick the boxes you took down, confirm. One Undo for the whole pickup.\n- Searching a hanging box opens its property with that box ticked; other boxes open their history.\n- Pull a Box: Hanging it later is first and the default, no date to fill in.",
+  "exe": "3.0.37/RPM-Toolbox.exe",
+  "sha256": "e2980caf38bbeec6e5ecc1cbacfaf3697f466fad4c53eb4712348ce5e15ecf35",
+  "size": 25559040
 }
