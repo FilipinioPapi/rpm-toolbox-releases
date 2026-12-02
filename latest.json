@@ -1,7 +1,7 @@
 {
-  "version": "3.0.35",
-  "notes": "- Boxes that weren't hung stay with the person, marked To return, until someone taps Returned.",
-  "exe": "3.0.35/RPM-Toolbox.exe",
-  "sha256": "5ce49da8e0d17c47c554871fd6662d2f16e0bf8740d2a2b2ec365bdab7ac5ea0",
-  "size": 25532928
+  "version": "3.0.36",
+  "notes": "- Boxes on the way to a property show at that property everywhere (Properties, property and unit pages, Pull a Box, search).",
+  "exe": "3.0.36/RPM-Toolbox.exe",
+  "sha256": "e17f2eaf105296511598ff12a0eea2fe9c3761d837f171c288f6e45581a5475d",
+  "size": 25536512
 }
