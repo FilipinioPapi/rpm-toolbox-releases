@@ -1,7 +1,7 @@
 {
-  "version": "3.0.38",
-  "notes": "- New property page: what's there now, boxes on the way, every box ever hung there with full dates, and the full history.\n- Boxes on the way now show in search, Picked Up and address suggestions.\n- Undone hangs and pickups no longer show in timelines.",
-  "exe": "3.0.38/RPM-Toolbox.exe",
-  "sha256": "2a4a670ee15434430b00be99067a7b923c436e267a24316d00ea2cbf9296d138",
-  "size": 25571328
+  "version": "3.0.39",
+  "notes": "- Move a box to another unit at the same property: its property is listed first on the Move screen.",
+  "exe": "3.0.39/RPM-Toolbox.exe",
+  "sha256": "44b5851e4f760e2b1ce5d05cd0507f36e268b80812b804b8374a97aaf6ea826d",
+  "size": 25571840
 }
