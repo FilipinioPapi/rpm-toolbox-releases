@@ -1,7 +1,7 @@
 {
-  "version": "3.0.37",
-  "notes": "- Picked Up: pick the property, tick the boxes you took down, confirm. One Undo for the whole pickup.\n- Searching a hanging box opens its property with that box ticked; other boxes open their history.\n- Pull a Box: Hanging it later is first and the default, no date to fill in.",
-  "exe": "3.0.37/RPM-Toolbox.exe",
-  "sha256": "e2980caf38bbeec6e5ecc1cbacfaf3697f466fad4c53eb4712348ce5e15ecf35",
-  "size": 25559040
+  "version": "3.0.38",
+  "notes": "- New property page: what's there now, boxes on the way, every box ever hung there with full dates, and the full history.\n- Boxes on the way now show in search, Picked Up and address suggestions.\n- Undone hangs and pickups no longer show in timelines.",
+  "exe": "3.0.38/RPM-Toolbox.exe",
+  "sha256": "2a4a670ee15434430b00be99067a7b923c436e267a24316d00ea2cbf9296d138",
+  "size": 25571328
 }
